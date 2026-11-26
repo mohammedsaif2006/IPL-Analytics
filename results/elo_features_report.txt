@@ -1,0 +1,26 @@
+IPL ELO FEATURE GENERATION REPORT
+==================================================
+Total matches: 1090
+Unique teams: 15
+Initial rating: 1500.0
+K factor: 32.0
+Same-day updates: aggregated before application
+Missing Elo values: 0
+Maximum difference error: 0.0
+
+FINAL HISTORICAL ELO RATINGS
+Kolkata Knight Riders: 1606.8048
+Rising Pune Supergiants: 1557.6051
+Chennai Super Kings: 1546.3876
+Gujarat Titans: 1539.7923
+Lucknow Super Giants: 1538.6203
+Royal Challengers Bengaluru: 1535.3111
+Rajasthan Royals: 1534.8169
+Delhi Capitals: 1525.8245
+Sunrisers Hyderabad: 1495.4270
+Kochi Tuskers Kerala: 1476.7948
+Mumbai Indians: 1463.9038
+Punjab Kings: 1457.5214
+Gujarat Lions: 1445.6296
+Deccan Chargers: 1424.7512
+Pune Warriors: 1350.8095

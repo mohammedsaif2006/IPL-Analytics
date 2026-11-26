@@ -1,0 +1,12 @@
+{
+    "selected_threshold": 0.46,
+    "selection_metric": "validation_balanced_accuracy",
+    "tie_breaker": "validation_f1_score",
+    "validation_records": 175,
+    "test_records": 218,
+    "test_used_for_threshold_selection": false,
+    "voting": "soft",
+    "tree_weight": 3,
+    "knn_weight": 1,
+    "evaluation_type": "retrospective"
+}

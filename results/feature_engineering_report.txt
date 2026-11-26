@@ -1,0 +1,48 @@
+IPL ADVANCED FEATURE ENGINEERING REPORT
+============================================================
+
+Original dataset: match_features_with_elo.csv
+Output dataset: match_features_engineered.csv
+Total matches: 1090
+Total columns: 48
+New features created: 10
+
+NEW FEATURES
+------------------------------------------------------------
+historical_win_rate_difference
+historical_wins_difference
+matches_played_difference
+recent_form_difference
+recent_wins_difference
+h2h_win_rate_difference
+h2h_wins_difference
+venue_win_rate_difference
+venue_experience_difference
+average_team_elo
+
+VALIDATION
+------------------------------------------------------------
+Duplicate match IDs: 0
+Missing dates: 0
+Missing values in new features: 0
+Maximum Elo difference error: 0.0000000000
+Target values: [0, 1]
+
+TEMPORAL SAFETY
+------------------------------------------------------------
+This script only derives features from existing pre-match fields.
+It does not use match outcomes to calculate predictors.
+The original date-grouped historical feature calculations are retained.
+No new same-day or future match statistics are calculated.
+
+FEATURE SUMMARY
+------------------------------------------------------------
+       historical_win_rate_difference  historical_wins_difference  matches_played_difference  recent_form_difference  recent_wins_difference  h2h_win_rate_difference  h2h_wins_difference  venue_win_rate_difference  venue_experience_difference  average_team_elo
+count                       1090.0000                   1090.0000                  1090.0000               1090.0000               1090.0000                1090.0000            1090.0000                  1090.0000                    1090.0000         1090.0000
+mean                          -0.0055                      0.4477                     1.1541                 -0.0023                 -0.0193                  -0.0146              -0.0743                     0.0775                       7.8275         1520.7777
+std                            0.1583                     34.3429                    65.1256                  0.3320                  1.6048                   0.4480               3.5093                     0.4929                      16.4437           40.6439
+min                           -1.0000                   -124.0000                  -218.0000                 -1.0000                 -5.0000                  -1.0000             -14.0000                    -1.0000                     -62.0000         1371.9713
+25%                           -0.0810                    -11.0000                    -7.7500                 -0.2000                 -1.0000                  -0.2000              -2.0000                    -0.2053                       0.0000         1493.7603
+50%                           -0.0030                      0.0000                     0.0000                  0.0000                  0.0000                   0.0000               0.0000                     0.0000                       3.0000         1521.1523
+75%                            0.0692                     13.0000                    11.0000                  0.2000                  1.0000                   0.2000               2.0000                     0.4901                      12.7500         1547.7502
+max                            1.0000                    122.0000                   218.0000                  1.0000                  4.0000                   1.0000              16.0000                     1.0000                      64.0000         1622.0755

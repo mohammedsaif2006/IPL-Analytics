@@ -1,0 +1,40 @@
+=================================================================
+IPL PLAYER PERFORMANCE ANALYSIS REPORT
+=================================================================
+
+Total delivery records: 260920
+Total unique players: 732
+Total seasons: 17
+
+TOP 10 BATSMEN BY RUNS
+-----------------------------------------------------------------
+        player   runs  matches_played  batting_average  strike_rate
+       V Kohli 8014.0             245        38.714976   132.048113
+      S Dhawan 6769.0             221        35.255208   127.093504
+     RG Sharma 6630.0             252        29.730942   131.105398
+     DA Warner 6567.0             184        40.042683   139.663973
+      SK Raina 5536.0             200        32.374269   136.826495
+      MS Dhoni 5243.0             229        39.126866   137.539349
+AB de Villiers 5181.0             170        39.853846   151.890941
+      CH Gayle 4997.0             141        39.658730   149.342499
+    RV Uthappa 4954.0             197        27.522222   130.334123
+    KD Karthik 4843.0             234        26.320652   135.279330
+
+TOP 10 BOWLERS BY WICKETS
+-----------------------------------------------------------------
+    player  wickets  runs_conceded  economy  bowling_average
+ YS Chahal    205.0         4602.0 7.842090        22.448780
+ PP Chawla    192.0         5108.0 7.960519        26.604167
+  DJ Bravo    183.0         4360.0 8.384615        23.825137
+   B Kumar    181.0         4929.0 7.563683        27.232044
+ SP Narine    180.0         4582.0 6.736584        25.455556
+  R Ashwin    180.0         5369.0 7.120690        29.827778
+  A Mishra    174.0         4145.0 7.377633        23.821839
+SL Malinga    170.0         3364.0 7.137199        19.788235
+ JJ Bumrah    168.0         3743.0 7.303415        22.279762
+ RA Jadeja    160.0         4864.0 7.621833        30.400000
+
+OUTPUT FILES
+-----------------------------------------------------------------
+C:\IPL-ANALYTICS\data\processed\player_performance.csv
+C:\IPL-ANALYTICS\data\processed\player_season_performance.csv

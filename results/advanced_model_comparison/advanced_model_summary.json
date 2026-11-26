@@ -1,0 +1,41 @@
+{
+    "project": "IPL Match Win Probability Prediction",
+    "experiment": "Advanced Model Comparison",
+    "features_count": 33,
+    "models_compared": [
+        "DecisionTree_Benchmark",
+        "LogisticRegression",
+        "RandomForest",
+        "ExtraTrees",
+        "HistGradientBoosting"
+    ],
+    "split_sizes": {
+        "training": 728,
+        "validation": 160,
+        "test": 202
+    },
+    "split_dates": {
+        "training_end": "2019-04-19",
+        "validation_end": "2022-04-08",
+        "test_start": "2022-04-09",
+        "test_end": "2024-05-26"
+    },
+    "selected_model": "DecisionTree_Benchmark",
+    "selection_method": "Highest validation balanced accuracy; ROC-AUC used as tie-breaker.",
+    "selected_validation_metrics": {
+        "model": "DecisionTree_Benchmark",
+        "accuracy": 0.53125,
+        "balanced_accuracy": 0.5383566040763923,
+        "precision": 0.45348837209302323,
+        "recall": 0.582089552238806,
+        "specificity": 0.4946236559139785,
+        "f1": 0.5098039215686274,
+        "roc_auc": 0.523832450649976
+    },
+    "test_evaluation_note": "Retrospective only. Test results were not used for model selection.",
+    "files": {
+        "validation_results": "C:\\IPL-ANALYTICS\\results\\advanced_model_comparison\\validation_model_comparison.csv",
+        "test_results": "C:\\IPL-ANALYTICS\\results\\advanced_model_comparison\\retrospective_test_metrics.csv",
+        "selected_model": "C:\\IPL-ANALYTICS\\models\\ipl_selected_advanced_model.joblib"
+    }
+}

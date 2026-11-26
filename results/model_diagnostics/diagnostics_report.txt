@@ -1,0 +1,138 @@
+IPL ANALYTICS — PHASE 11 MODEL DIAGNOSTICS
+========================================================================
+Model: selected full-feature Decision Tree
+Numeric features: 33
+Parameters: {'max_depth': 4, 'min_samples_leaf': 10, 'min_samples_split': 10, 'class_weight': 'balanced'}
+Chronological split (train/validation/test): (728, 160, 202)
+
+Validation metrics use the configuration-selection set.
+Test-based metrics and charts are RETROSPECTIVE ONLY.
+The test set was used in prior experiments; no test-based tuning or
+selection was performed by this diagnostics script.
+
+METRICS
+------------------------------------------------------------------------
+
+TRAINING_FIT
+{
+  "n": 728,
+  "accuracy": 0.6016483516483516,
+  "balanced_accuracy": 0.5996202924202199,
+  "precision": 0.6140350877192983,
+  "recall": 0.6430446194225722,
+  "specificity": 0.5561959654178674,
+  "f1": 0.6282051282051282,
+  "roc_auc": 0.6462630571754899,
+  "brier_score": 0.22853034735423627,
+  "log_loss": 0.6449740356622756,
+  "tn": 193,
+  "fp": 154,
+  "fn": 136,
+  "tp": 245,
+  "predicted_team1_wins": 399,
+  "observed_team1_wins": 381,
+  "mean_predicted_probability": 0.5019874555020712,
+  "observed_win_rate": 0.5233516483516484
+}
+
+Classification report:
+                precision    recall  f1-score   support
+
+Team 2 won (0)       0.59      0.56      0.57       347
+Team 1 won (1)       0.61      0.64      0.63       381
+
+      accuracy                           0.60       728
+     macro avg       0.60      0.60      0.60       728
+  weighted avg       0.60      0.60      0.60       728
+
+
+VALIDATION_CONFIGURATION_SELECTION_SET
+{
+  "n": 160,
+  "accuracy": 0.53125,
+  "balanced_accuracy": 0.5383566040763923,
+  "precision": 0.45348837209302323,
+  "recall": 0.582089552238806,
+  "specificity": 0.4946236559139785,
+  "f1": 0.5098039215686274,
+  "roc_auc": 0.523832450649976,
+  "brier_score": 0.2783638802307409,
+  "log_loss": 2.8594174229811378,
+  "tn": 46,
+  "fp": 47,
+  "fn": 28,
+  "tp": 39,
+  "predicted_team1_wins": 86,
+  "observed_team1_wins": 67,
+  "mean_predicted_probability": 0.40774828207189484,
+  "observed_win_rate": 0.41875
+}
+
+Classification report:
+                precision    recall  f1-score   support
+
+Team 2 won (0)       0.62      0.49      0.55        93
+Team 1 won (1)       0.45      0.58      0.51        67
+
+      accuracy                           0.53       160
+     macro avg       0.54      0.54      0.53       160
+  weighted avg       0.55      0.53      0.53       160
+
+
+TEST_RETROSPECTIVE_ONLY
+{
+  "n": 202,
+  "accuracy": 0.4900990099009901,
+  "balanced_accuracy": 0.4862272503689129,
+  "precision": 0.5175438596491229,
+  "recall": 0.5514018691588785,
+  "specificity": 0.42105263157894735,
+  "f1": 0.5339366515837104,
+  "roc_auc": 0.4948844072798819,
+  "brier_score": 0.2928837834311876,
+  "log_loss": 2.451659523202207,
+  "tn": 40,
+  "fp": 55,
+  "fn": 48,
+  "tp": 59,
+  "predicted_team1_wins": 114,
+  "observed_team1_wins": 107,
+  "mean_predicted_probability": 0.44008386459707655,
+  "observed_win_rate": 0.5297029702970297
+}
+
+Classification report:
+                precision    recall  f1-score   support
+
+Team 2 won (0)       0.45      0.42      0.44        95
+Team 1 won (1)       0.52      0.55      0.53       107
+
+      accuracy                           0.49       202
+     macro avg       0.49      0.49      0.49       202
+  weighted avg       0.49      0.49      0.49       202
+
+
+TREE STRUCTURE
+------------------------------------------------------------------------
+Actual depth: 4
+Leaf count: 10
+Training samples at root: 728
+
+TOP FEATURE IMPORTANCES
+------------------------------------------------------------------------
+                   feature  importance
+historical_wins_difference    0.194430
+         team1_wins_before    0.148265
+      team2_venue_win_rate    0.128928
+            team2_win_rate    0.124303
+          average_team_elo    0.110652
+            team1_win_rate    0.103929
+ venue_win_rate_difference    0.097273
+          team2_elo_before    0.092221
+      team1_matches_before    0.000000
+     team2_recent_win_rate    0.000000
+        h2h_matches_before    0.000000
+            team1_h2h_wins    0.000000
+      team2_matches_before    0.000000
+         team2_wins_before    0.000000
+         team1_recent_wins    0.000000

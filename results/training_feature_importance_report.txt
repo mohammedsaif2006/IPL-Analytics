@@ -1,0 +1,39 @@
+IPL TRAINING-ONLY FEATURE IMPORTANCE REPORT
+=================================================================
+
+Total dataset matches: 1090
+Training matches: 728
+Training period ends: 2019-04-19
+Numerical features evaluated: 33
+
+METHODS
+-----------------------------------------------------------------
+1. Mutual Information
+2. ANOVA F-score
+
+TOP 15 FEATURES
+-----------------------------------------------------------------
+                           feature  mutual_information  anova_f_score  anova_p_value  mi_rank  anova_rank  average_rank
+                    team1_win_rate             0.01050        7.94580        0.00495        7           1           4.0
+team1_elo_expected_win_probability             0.00647        7.05047        0.00810        9           3           6.0
+              team1_venue_win_rate             0.01384        4.23535        0.03995        6           7           6.5
+                  team1_elo_before             0.00628        5.95446        0.01492       10           4           7.0
+                    elo_difference             0.00566        7.20327        0.00744       12           2           7.0
+                 team2_wins_before             0.01705        1.36339        0.24333        4          14           9.0
+    historical_win_rate_difference             0.00000        5.26328        0.02206       16           5          10.5
+             team1_recent_win_rate             0.00000        4.77826        0.02914       16           6          11.0
+               team1_venue_matches             0.00577        1.60410        0.20573       11          13          12.0
+                 team1_recent_wins             0.00000        3.09339        0.07903       16           8          12.0
+                  average_team_elo             0.03707        0.52128        0.47053        1          24          12.5
+        historical_wins_difference             0.00000        2.63099        0.10523       16           9          12.5
+               team2_venue_matches             0.01474        0.64182        0.42331        5          21          13.0
+               h2h_wins_difference             0.00000        2.48491        0.11538       16          10          13.0
+         matches_played_difference             0.01965        0.43407        0.51021        2          25          13.5
+
+IMPORTANT NOTES
+-----------------------------------------------------------------
+Only training-period rows were used.
+No validation or test labels were used.
+Toss information was excluded for pre-toss analysis.
+Statistical rankings do not guarantee predictive improvement.
+Feature selection must be confirmed using validation data.

@@ -1,0 +1,62 @@
+======================================================================
+IPL MATCH FEATURE ENGINEERING REPORT
+======================================================================
+
+Valid dated match records: 1095
+Completed matches used: 1090
+Matches skipped: 5
+Generated columns: 28
+
+VALIDATION RESULTS
+----------------------------------------------------------------------
+Missing values: 0
+Duplicate match IDs: 0
+Invalid targets: 0
+Target consistency errors: 0
+Chronological order valid: True
+
+SAME-DAY LEAKAGE PREVENTION
+----------------------------------------------------------------------
+Features for all matches on a date are calculated
+before any results from that date update history.
+
+TARGET DISTRIBUTION
+----------------------------------------------------------------------
+team1_won
+1    555
+0    535
+
+FEATURE COLUMNS
+----------------------------------------------------------------------
+match_id
+match_date
+season
+venue
+city
+team1
+team2
+team1_matches_before
+team2_matches_before
+team1_wins_before
+team2_wins_before
+team1_win_rate
+team2_win_rate
+team1_recent_wins
+team2_recent_wins
+team1_recent_win_rate
+team2_recent_win_rate
+h2h_matches_before
+team1_h2h_wins
+team2_h2h_wins
+team1_h2h_win_rate
+team2_h2h_win_rate
+team1_venue_matches
+team2_venue_matches
+team1_venue_win_rate
+team2_venue_win_rate
+winner
+team1_won
+
+OUTPUT FILE
+----------------------------------------------------------------------
+C:\IPL-ANALYTICS\data\processed\match_features.csv

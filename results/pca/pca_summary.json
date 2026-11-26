@@ -1,0 +1,10 @@
+{
+    "players_analyzed": 732,
+    "original_features": 16,
+    "components_for_80_percent_variance": 3,
+    "variance_explained_by_selected_components": 0.8550005969130818,
+    "first_component_variance": 0.4470851392140321,
+    "second_component_variance": 0.2793527727995917,
+    "standardization": "StandardScaler",
+    "pca_method": "scikit-learn PCA"
+}

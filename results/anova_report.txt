@@ -1,0 +1,46 @@
+IPL MATCH WIN PREDICTION PROJECT
+ANOVA FEATURE ANALYSIS REPORT
+=======================================================
+
+Total dataset records: 1090
+Valid records analyzed: 1090
+Target variable: team1_won
+Features analyzed: 19
+
+TARGET DISTRIBUTION
+-------------------------------------------------------
+Class 0: 535 matches
+Class 1: 555 matches
+
+ANOVA FEATURE RANKING
+-------------------------------------------------------
+ rank               feature  f_score  p_value  significant_at_0.05
+    1        team1_win_rate 4.381405 0.036564                 True
+    2   team2_venue_matches 3.715605 0.054166                False
+    3   team1_venue_matches 2.567590 0.109364                False
+    4 team1_recent_win_rate 1.875116 0.171173                False
+    5 team2_recent_win_rate 1.636198 0.201121                False
+    6     team2_wins_before 1.573883 0.209913                False
+    7     team1_recent_wins 1.537680 0.215231                False
+    8  team1_matches_before 1.498201 0.221213                False
+    9     team2_recent_wins 1.477034 0.224503                False
+   10    team1_h2h_win_rate 1.434217 0.231338                False
+   11     team1_wins_before 1.083162 0.298223                False
+   12  team2_matches_before 0.973571 0.324010                False
+   13        team2_h2h_wins 0.900324 0.342906                False
+   14  team2_venue_win_rate 0.768082 0.381005                False
+   15    h2h_matches_before 0.369765 0.543259                False
+   16    team2_h2h_win_rate 0.192975 0.660539                False
+   17  team1_venue_win_rate 0.191320 0.661907                False
+   18        team2_win_rate 0.071403 0.789356                False
+   19        team1_h2h_wins 0.035451 0.850689                False
+
+INTERPRETATION
+-------------------------------------------------------
+The ANOVA F-test compares the numerical feature distributions between the two match outcome classes.
+
+A larger F-score indicates greater separation between the class means relative to within-class variation.
+A p-value below 0.05 indicates statistical evidence of a difference between the two classes for that feature.
+
+These results show association, not causation. Correlated features and multiple statistical tests should be considered when interpreting the rankings.
+ANOVA results are exploratory and will be used to support feature selection for the prediction models.

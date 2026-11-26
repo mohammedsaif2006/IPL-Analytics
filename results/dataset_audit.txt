@@ -1,0 +1,114 @@
+IPL DATASET AUDIT
+
+Matches shape: (1095, 20)
+Deliveries shape: (260920, 17)
+
+MATCHES COLUMNS
+id                   int64
+season                 str
+city                   str
+date                   str
+match_type             str
+player_of_match        str
+venue                  str
+team1                  str
+team2                  str
+toss_winner            str
+toss_decision          str
+winner                 str
+result                 str
+result_margin      float64
+target_runs        float64
+target_overs       float64
+super_over             str
+method                 str
+umpire1                str
+umpire2                str
+dtype: object
+
+DELIVERIES COLUMNS
+match_id            int64
+inning              int64
+batting_team          str
+bowling_team          str
+over                int64
+ball                int64
+batter                str
+bowler                str
+non_striker           str
+batsman_runs        int64
+extra_runs          int64
+total_runs          int64
+extras_type           str
+is_wicket           int64
+player_dismissed      str
+dismissal_kind        str
+fielder               str
+dtype: object
+
+MATCHES MISSING VALUES
+id                    0
+season                0
+city                 51
+date                  0
+match_type            0
+player_of_match       5
+venue                 0
+team1                 0
+team2                 0
+toss_winner           0
+toss_decision         0
+winner                5
+result                0
+result_margin        19
+target_runs           3
+target_overs          3
+super_over            0
+method             1074
+umpire1               0
+umpire2               0
+dtype: int64
+
+DELIVERIES MISSING VALUES
+match_id                 0
+inning                   0
+batting_team             0
+bowling_team             0
+over                     0
+ball                     0
+batter                   0
+bowler                   0
+non_striker              0
+batsman_runs             0
+extra_runs               0
+total_runs               0
+extras_type         246795
+is_wicket                0
+player_dismissed    247970
+dismissal_kind      247970
+fielder             251566
+dtype: int64
+
+Match duplicates: 0
+Delivery duplicates: 0
+
+Seasons:
+season
+2013       76
+2012       74
+2022       74
+2023       74
+2011       73
+2024       71
+2009/10    60
+2014       60
+2016       60
+2018       60
+2019       60
+2020/21    60
+2021       60
+2015       59
+2017       59
+2007/08    58
+2009       57
+Name: count, dtype: int64

@@ -1,0 +1,96 @@
+IPL DATA PREPROCESSING AND VALIDATION REPORT
+=================================================================
+
+1. DATASET INFORMATION
+----------------------------------------
+Original matches: 1095
+Original deliveries: 260920
+Processed matches: 1095
+Processed deliveries: 260920
+
+2. DUPLICATE VALIDATION
+----------------------------------------
+Duplicate match IDs: 0
+Duplicate match rows: 0
+Duplicate delivery rows: 0
+
+3. MATCH-DELIVERY RELATIONSHIP
+----------------------------------------
+Orphan delivery match IDs: 0
+Matches without deliveries: 0
+
+4. TEAM VALIDATION
+----------------------------------------
+Invalid batting team rows: 0
+Invalid bowling team rows: 0
+
+5. WINNER VALIDATION
+----------------------------------------
+Missing winners: 5
+Winners not listed as participants: 0
+
+6. MISSING VALUES - MATCHES
+----------------------------------------
+id                    0
+season                0
+city                 51
+date                  0
+match_type            0
+player_of_match       5
+venue                 0
+team1                 0
+team2                 0
+toss_winner           0
+toss_decision         0
+winner                5
+result                0
+result_margin        19
+target_runs           3
+target_overs          3
+super_over            0
+method             1074
+umpire1               0
+umpire2               0
+
+7. MISSING VALUES - DELIVERIES
+----------------------------------------
+match_id                 0
+inning                   0
+batting_team             0
+bowling_team             0
+over                     0
+ball                     0
+batter                   0
+bowler                   0
+non_striker              0
+batsman_runs             0
+extra_runs               0
+total_runs               0
+extras_type         246795
+is_wicket                0
+player_dismissed    247970
+dismissal_kind      247970
+fielder             251566
+
+8. IPL SEASON COUNTS
+----------------------------------------
+season
+2013       76
+2012       74
+2022       74
+2023       74
+2011       73
+2024       71
+2009/10    60
+2014       60
+2016       60
+2018       60
+2019       60
+2020/21    60
+2021       60
+2015       59
+2017       59
+2007/08    58
+2009       57
+
+Original raw datasets were not modified.

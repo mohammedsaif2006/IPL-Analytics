@@ -1,0 +1,34 @@
+feature,exists_in_dataset,final_classification,verification_basis
+team1_matches_before,True,Approved,Historical team match count
+team2_matches_before,True,Approved,Historical team match count
+team1_wins_before,True,Approved,Historical team wins
+team2_wins_before,True,Approved,Historical team wins
+team1_win_rate,True,Approved,Historical team win rate
+team2_win_rate,True,Approved,Historical team win rate
+team1_recent_wins,True,Approved,Previous-match recent form
+team2_recent_wins,True,Approved,Previous-match recent form
+team1_recent_win_rate,True,Approved,Previous-match recent form
+team2_recent_win_rate,True,Approved,Previous-match recent form
+h2h_matches_before,True,Approved,Previous head-to-head matches
+team1_h2h_wins,True,Approved,Previous head-to-head wins
+team2_h2h_wins,True,Approved,Previous head-to-head wins
+team1_h2h_win_rate,True,Approved,Previous head-to-head win rate
+team2_h2h_win_rate,True,Approved,Previous head-to-head win rate
+team1_venue_matches,True,Approved,Previous venue experience
+team2_venue_matches,True,Approved,Previous venue experience
+team1_venue_win_rate,True,Approved,Previous venue win rate
+team2_venue_win_rate,True,Approved,Previous venue win rate
+team1_elo_before,True,Approved,Pre-match Elo rating
+team2_elo_before,True,Approved,Pre-match Elo rating
+elo_difference,True,Approved,Difference between pre-match Elo ratings
+team1_elo_expected_win_probability,True,Approved,Probability from pre-match Elo
+historical_win_rate_difference,True,Approved,Difference of historical win rates
+historical_wins_difference,True,Approved,Difference of historical win counts
+matches_played_difference,True,Approved,Difference of previous match counts
+recent_form_difference,True,Approved,Difference of previous recent form
+recent_wins_difference,True,Approved,Difference of previous recent wins
+h2h_win_rate_difference,True,Approved,Difference of previous H2H rates
+h2h_wins_difference,True,Approved,Difference of previous H2H wins
+venue_win_rate_difference,True,Approved,Difference of previous venue rates
+venue_experience_difference,True,Approved,Difference of previous venue experience
+average_team_elo,True,Approved,Average of pre-match Elo ratings

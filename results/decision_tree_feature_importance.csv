@@ -1,0 +1,112 @@
+feature,importance
+numeric__team2_wins_before,0.1674382104497459
+numeric__team2_h2h_wins,0.15014079493147067
+numeric__team1_win_rate,0.14831016452759235
+categorical__season_2013,0.1119662672329889
+numeric__team1_recent_win_rate,0.09079068941532195
+numeric__team2_venue_matches,0.0756405826321933
+categorical__team1_Chennai Super Kings,0.07270356798243775
+numeric__team1_venue_win_rate,0.05970908050933846
+numeric__h2h_matches_before,0.051957872675370165
+numeric__team2_recent_win_rate,0.03971629198725135
+numeric__team1_matches_before,0.02963884085524494
+numeric__team1_h2h_win_rate,0.0019876368010442245
+numeric__team1_recent_wins,0.0
+numeric__team2_matches_before,0.0
+numeric__team2_win_rate,0.0
+numeric__team2_h2h_win_rate,0.0
+numeric__team1_h2h_wins,0.0
+numeric__team2_recent_wins,0.0
+numeric__team1_venue_matches,0.0
+numeric__team2_venue_win_rate,0.0
+categorical__team1_Deccan Chargers,0.0
+categorical__team1_Delhi Capitals,0.0
+categorical__team1_Delhi Daredevils,0.0
+categorical__team1_Gujarat Lions,0.0
+categorical__team1_Kings XI Punjab,0.0
+categorical__team1_Kochi Tuskers Kerala,0.0
+categorical__team1_Kolkata Knight Riders,0.0
+categorical__team1_Mumbai Indians,0.0
+categorical__team1_Pune Warriors,0.0
+categorical__team1_Punjab Kings,0.0
+categorical__team1_Rajasthan Royals,0.0
+categorical__team1_Rising Pune Supergiant,0.0
+categorical__team1_Rising Pune Supergiants,0.0
+categorical__team1_Royal Challengers Bangalore,0.0
+categorical__team1_Sunrisers Hyderabad,0.0
+categorical__team2_Chennai Super Kings,0.0
+categorical__team2_Deccan Chargers,0.0
+categorical__team2_Delhi Capitals,0.0
+categorical__team2_Delhi Daredevils,0.0
+categorical__team2_Gujarat Lions,0.0
+categorical__team2_Kings XI Punjab,0.0
+categorical__team2_Kochi Tuskers Kerala,0.0
+categorical__team2_Kolkata Knight Riders,0.0
+categorical__team2_Mumbai Indians,0.0
+categorical__team2_Pune Warriors,0.0
+categorical__team2_Punjab Kings,0.0
+numeric__team1_wins_before,0.0
+categorical__team2_Rajasthan Royals,0.0
+categorical__team2_Rising Pune Supergiant,0.0
+categorical__team2_Royal Challengers Bangalore,0.0
+categorical__team2_Rising Pune Supergiants,0.0
+categorical__venue_Arun Jaitley Stadium,0.0
+"categorical__venue_Arun Jaitley Stadium, Delhi",0.0
+categorical__venue_Barabati Stadium,0.0
+categorical__team2_Sunrisers Hyderabad,0.0
+"categorical__venue_Brabourne Stadium, Mumbai",0.0
+categorical__venue_Buffalo Park,0.0
+categorical__venue_De Beers Diamond Oval,0.0
+categorical__venue_Dr DY Patil Sports Academy,0.0
+categorical__venue_Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0.0
+categorical__venue_Dubai International Cricket Stadium,0.0
+categorical__venue_Eden Gardens,0.0
+categorical__venue_Brabourne Stadium,0.0
+categorical__venue_Green Park,0.0
+categorical__venue_Himachal Pradesh Cricket Association Stadium,0.0
+categorical__venue_Holkar Cricket Stadium,0.0
+categorical__venue_JSCA International Stadium Complex,0.0
+categorical__venue_Kingsmead,0.0
+categorical__venue_M Chinnaswamy Stadium,0.0
+categorical__venue_M.Chinnaswamy Stadium,0.0
+categorical__venue_MA Chidambaram Stadium,0.0
+"categorical__venue_MA Chidambaram Stadium, Chepauk",0.0
+"categorical__venue_MA Chidambaram Stadium, Chepauk, Chennai",0.0
+categorical__venue_Maharashtra Cricket Association Stadium,0.0
+"categorical__venue_Narendra Modi Stadium, Ahmedabad",0.0
+categorical__venue_Nehru Stadium,0.0
+categorical__venue_New Wanderers Stadium,0.0
+categorical__venue_Newlands,0.0
+categorical__venue_Feroz Shah Kotla,0.0
+categorical__venue_OUTsurance Oval,0.0
+categorical__venue_Punjab Cricket Association IS Bindra Stadium,0.0
+"categorical__venue_Punjab Cricket Association Stadium, Mohali",0.0
+"categorical__venue_Punjab Cricket Association IS Bindra Stadium, Mohali",0.0
+"categorical__venue_Rajiv Gandhi International Stadium, Uppal",0.0
+"categorical__venue_Sardar Patel Stadium, Motera",0.0
+categorical__venue_Saurashtra Cricket Association Stadium,0.0
+categorical__venue_Rajiv Gandhi International Stadium,0.0
+categorical__venue_Shaheed Veer Narayan Singh International Stadium,0.0
+categorical__venue_Sharjah Cricket Stadium,0.0
+categorical__venue_Sheikh Zayed Stadium,0.0
+categorical__venue_St George's Park,0.0
+categorical__venue_Subrata Roy Sahara Stadium,0.0
+categorical__venue_SuperSport Park,0.0
+"categorical__venue_Vidarbha Cricket Association Stadium, Jamtha",0.0
+categorical__venue_Sawai Mansingh Stadium,0.0
+categorical__venue_Wankhede Stadium,0.0
+"categorical__venue_Wankhede Stadium, Mumbai",0.0
+categorical__season_2007/08,0.0
+"categorical__venue_Zayed Cricket Stadium, Abu Dhabi",0.0
+categorical__season_2009,0.0
+categorical__season_2009/10,0.0
+categorical__season_2011,0.0
+categorical__season_2012,0.0
+categorical__season_2014,0.0
+categorical__season_2015,0.0
+categorical__season_2016,0.0
+categorical__season_2017,0.0
+categorical__season_2018,0.0
+categorical__season_2019,0.0
+categorical__season_2020/21,0.0
+categorical__season_2021,0.0

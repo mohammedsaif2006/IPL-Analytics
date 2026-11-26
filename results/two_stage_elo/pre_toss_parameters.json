@@ -1,0 +1,13 @@
+{
+    "decision_tree": {
+        "max_depth": 7,
+        "min_samples_leaf": 10,
+        "min_samples_split": 10,
+        "class_weight": null
+    },
+    "knn": {
+        "n_neighbors": 9,
+        "weights": "uniform",
+        "p": 1
+    }
+}

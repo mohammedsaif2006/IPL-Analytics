@@ -1,0 +1,151 @@
+{
+    "all_features_decision_tree": {
+        "features": [
+            "team1_matches_before",
+            "team2_matches_before",
+            "team1_wins_before",
+            "team2_wins_before",
+            "team1_win_rate",
+            "team2_win_rate",
+            "team1_recent_wins",
+            "team2_recent_wins",
+            "team1_recent_win_rate",
+            "team2_recent_win_rate",
+            "h2h_matches_before",
+            "team1_h2h_wins",
+            "team2_h2h_wins",
+            "team1_h2h_win_rate",
+            "team2_h2h_win_rate",
+            "team1_venue_matches",
+            "team2_venue_matches",
+            "team1_venue_win_rate",
+            "team2_venue_win_rate",
+            "team1_elo_before",
+            "team2_elo_before",
+            "elo_difference",
+            "team1_elo_expected_win_probability",
+            "historical_win_rate_difference",
+            "historical_wins_difference",
+            "matches_played_difference",
+            "recent_form_difference",
+            "recent_wins_difference",
+            "h2h_win_rate_difference",
+            "h2h_wins_difference",
+            "venue_win_rate_difference",
+            "venue_experience_difference",
+            "average_team_elo"
+        ],
+        "parameters": {
+            "max_depth": 4,
+            "min_samples_leaf": 10,
+            "min_samples_split": 10,
+            "class_weight": "balanced"
+        }
+    },
+    "all_features_knn": {
+        "features": [
+            "team1_matches_before",
+            "team2_matches_before",
+            "team1_wins_before",
+            "team2_wins_before",
+            "team1_win_rate",
+            "team2_win_rate",
+            "team1_recent_wins",
+            "team2_recent_wins",
+            "team1_recent_win_rate",
+            "team2_recent_win_rate",
+            "h2h_matches_before",
+            "team1_h2h_wins",
+            "team2_h2h_wins",
+            "team1_h2h_win_rate",
+            "team2_h2h_win_rate",
+            "team1_venue_matches",
+            "team2_venue_matches",
+            "team1_venue_win_rate",
+            "team2_venue_win_rate",
+            "team1_elo_before",
+            "team2_elo_before",
+            "elo_difference",
+            "team1_elo_expected_win_probability",
+            "historical_win_rate_difference",
+            "historical_wins_difference",
+            "matches_played_difference",
+            "recent_form_difference",
+            "recent_wins_difference",
+            "h2h_win_rate_difference",
+            "h2h_wins_difference",
+            "venue_win_rate_difference",
+            "venue_experience_difference",
+            "average_team_elo"
+        ],
+        "parameters": {
+            "n_neighbors": 21,
+            "weights": "uniform",
+            "p": 1
+        }
+    },
+    "top_7_features_decision_tree": {
+        "features": [
+            "team1_win_rate",
+            "team1_elo_expected_win_probability",
+            "team1_venue_win_rate",
+            "team1_elo_before",
+            "elo_difference",
+            "team2_wins_before",
+            "historical_win_rate_difference"
+        ],
+        "parameters": {
+            "max_depth": 5,
+            "min_samples_leaf": 20,
+            "min_samples_split": 10,
+            "class_weight": null
+        }
+    },
+    "top_7_features_knn": {
+        "features": [
+            "team1_win_rate",
+            "team1_elo_expected_win_probability",
+            "team1_venue_win_rate",
+            "team1_elo_before",
+            "elo_difference",
+            "team2_wins_before",
+            "historical_win_rate_difference"
+        ],
+        "parameters": {
+            "n_neighbors": 9,
+            "weights": "uniform",
+            "p": 2
+        }
+    },
+    "top_6_nonredundant_decision_tree": {
+        "features": [
+            "team1_win_rate",
+            "team1_venue_win_rate",
+            "team1_elo_before",
+            "elo_difference",
+            "team2_wins_before",
+            "historical_win_rate_difference"
+        ],
+        "parameters": {
+            "max_depth": 5,
+            "min_samples_leaf": 20,
+            "min_samples_split": 10,
+            "class_weight": null
+        }
+    },
+    "top_6_nonredundant_knn": {
+        "features": [
+            "team1_win_rate",
+            "team1_venue_win_rate",
+            "team1_elo_before",
+            "elo_difference",
+            "team2_wins_before",
+            "historical_win_rate_difference"
+        ],
+        "parameters": {
+            "n_neighbors": 31,
+            "weights": "uniform",
+            "p": 1
+        }
+    }
+}

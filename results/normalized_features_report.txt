@@ -1,0 +1,45 @@
+======================================================================
+IPL NORMALIZED MATCH FEATURE ENGINEERING REPORT
+======================================================================
+
+Completed matches: 1090
+Generated columns: 34
+
+VALIDATION RESULTS
+----------------------------------------------------------------------
+Missing values: 0
+Duplicate match IDs: 0
+Invalid targets: 0
+Target consistency errors: 0
+Invalid toss winners: 0
+Chronological order valid: True
+
+FRANCHISE NAME NORMALIZATION
+----------------------------------------------------------------------
+Delhi Daredevils -> Delhi Capitals
+Kings XI Punjab -> Punjab Kings
+Royal Challengers Bangalore -> Royal Challengers Bengaluru
+Rising Pune Supergiant -> Rising Pune Supergiants
+
+TARGET DISTRIBUTION
+----------------------------------------------------------------------
+team1_won
+1    555
+0    535
+
+TOSS DECISION DISTRIBUTION
+----------------------------------------------------------------------
+toss_decision
+field    700
+bat      390
+
+SAME-DAY LEAKAGE PREVENTION
+----------------------------------------------------------------------
+All matches on a date use historical results
+from dates strictly before that date.
+History is updated only after all matches
+for the date have their features calculated.
+
+OUTPUT FILE
+----------------------------------------------------------------------
+C:\IPL-ANALYTICS\data\processed\match_features_normalized.csv

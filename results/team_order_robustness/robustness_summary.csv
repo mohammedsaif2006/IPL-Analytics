@@ -1,0 +1,12 @@
+metric,value
+test_matches,202.0
+original_accuracy,0.5297029702970297
+reversed_accuracy,0.4900990099009901
+original_balanced_accuracy,0.5336448598130841
+reversed_balanced_accuracy,0.4868175110673881
+original_roc_auc,0.5523364485981308
+reversed_roc_auc,0.4561239547466798
+prediction_order_consistency,0.5148514851485149
+mean_probability_symmetry_error,0.2793408955477322
+median_probability_symmetry_error,0.18446423853062588
+maximum_probability_symmetry_error,0.9180327868852459

@@ -1,0 +1,104 @@
+{
+    "PRE_TOSS": {
+        "feature_columns": [
+            "team1_matches_before",
+            "team2_matches_before",
+            "team1_wins_before",
+            "team2_wins_before",
+            "team1_win_rate",
+            "team2_win_rate",
+            "team1_recent_wins",
+            "team2_recent_wins",
+            "team1_recent_win_rate",
+            "team2_recent_win_rate",
+            "h2h_matches_before",
+            "team1_h2h_wins",
+            "team2_h2h_wins",
+            "team1_h2h_win_rate",
+            "team2_h2h_win_rate",
+            "team1_venue_matches",
+            "team2_venue_matches",
+            "team1_venue_win_rate",
+            "team2_venue_win_rate",
+            "team1",
+            "team2",
+            "venue",
+            "city",
+            "season"
+        ],
+        "decision_tree_parameters": {
+            "class_weight": null,
+            "max_depth": null,
+            "min_samples_leaf": 20,
+            "min_samples_split": 10
+        },
+        "knn_parameters": {
+            "metric": "minkowski",
+            "n_neighbors": 31,
+            "p": 2,
+            "weights": "uniform"
+        },
+        "validation_accuracy": {
+            "decision_tree": 0.59375,
+            "knn": 0.5625,
+            "stacking": 0.5875
+        },
+        "test_accuracy": {
+            "decision_tree": 0.48514851485148514,
+            "knn": 0.44554455445544555,
+            "stacking": 0.504950495049505
+        }
+    },
+    "POST_TOSS": {
+        "feature_columns": [
+            "team1_matches_before",
+            "team2_matches_before",
+            "team1_wins_before",
+            "team2_wins_before",
+            "team1_win_rate",
+            "team2_win_rate",
+            "team1_recent_wins",
+            "team2_recent_wins",
+            "team1_recent_win_rate",
+            "team2_recent_win_rate",
+            "h2h_matches_before",
+            "team1_h2h_wins",
+            "team2_h2h_wins",
+            "team1_h2h_win_rate",
+            "team2_h2h_win_rate",
+            "team1_venue_matches",
+            "team2_venue_matches",
+            "team1_venue_win_rate",
+            "team2_venue_win_rate",
+            "toss_winner_is_team1",
+            "team1",
+            "team2",
+            "venue",
+            "city",
+            "season",
+            "toss_decision"
+        ],
+        "decision_tree_parameters": {
+            "class_weight": null,
+            "max_depth": null,
+            "min_samples_leaf": 20,
+            "min_samples_split": 10
+        },
+        "knn_parameters": {
+            "metric": "minkowski",
+            "n_neighbors": 31,
+            "p": 1,
+            "weights": "uniform"
+        },
+        "validation_accuracy": {
+            "decision_tree": 0.6,
+            "knn": 0.5625,
+            "stacking": 0.6
+        },
+        "test_accuracy": {
+            "decision_tree": 0.48514851485148514,
+            "knn": 0.46534653465346537,
+            "stacking": 0.4900990099009901
+        }
+    }
+}

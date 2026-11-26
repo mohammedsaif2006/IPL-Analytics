@@ -1,0 +1,49 @@
+PRE-TOSS PIPELINE VALIDATION REPORT
+=======================================================
+Dataset: C:\IPL-ANALYTICS\data\processed\match_features_engineered.csv
+Metadata: C:\IPL-ANALYTICS\models\pre_toss_hybrid\pre_toss_hybrid_metadata.json
+Dataset rows: 1090
+Dataset columns: 48
+Pre-toss model features: 33
+
+Checks passed: 11
+Checks failed: 0
+
+INDIVIDUAL CHECK RESULTS
+-------------------------------------------------------
+[PASS] Dataset loaded
+    Rows: 1090, columns: 48
+
+[PASS] Metadata feature list exists
+    Features listed: 33
+
+[PASS] Metadata feature count matches list
+    Metadata count: 33; actual list length: 33
+
+[PASS] All model features exist in dataset
+    Missing features: None
+
+[PASS] Pre-toss feature list excludes toss/result fields
+    Suspicious feature names: None
+
+[PASS] Target columns excluded from model inputs
+    Target columns found in dataset: ['team1_won', 'winner']; target columns used as features: []
+
+[PASS] Historical features use date-batched updates
+    Date grouping found: True; daily update queue found: True; update loop follows queue creation: True. This is a source-structure check, not a complete runtime proof.
+
+[PASS] Elo uses date-batched rating updates
+    Date grouping found: True; daily delta queue found: True; rating update follows delta creation: True. This is a source-structure check, not a complete runtime proof.
+
+[PASS] Elo difference values are consistent
+    Maximum Elo difference error: 4.547473508864641e-13
+
+[PASS] Model feature columns have no missing values
+    Missing values across model features: 0
+
+[PASS] Pre-toss feature count is 33
+    Feature count found: 33
+
+IMPORTANT LIMITATION
+-------------------------------------------------------
+This automated report checks dataset consistency and selected source-code structures. Static source checks do not mathematically prove the absence of all leakage. The pre-toss feature audit is an initial availability check and still requires confirmation that every feature is computed only from information available before the toss.

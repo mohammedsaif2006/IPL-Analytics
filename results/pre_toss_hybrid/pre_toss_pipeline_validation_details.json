@@ -1,0 +1,67 @@
+{
+    "dataset": "C:\\IPL-ANALYTICS\\data\\processed\\match_features_engineered.csv",
+    "metadata": "C:\\IPL-ANALYTICS\\models\\pre_toss_hybrid\\pre_toss_hybrid_metadata.json",
+    "dataset_rows": 1090,
+    "dataset_columns": 48,
+    "feature_count": 33,
+    "passed": 11,
+    "failed": 0,
+    "results": [
+        {
+            "check": "Dataset loaded",
+            "status": "PASS",
+            "details": "Rows: 1090, columns: 48"
+        },
+        {
+            "check": "Metadata feature list exists",
+            "status": "PASS",
+            "details": "Features listed: 33"
+        },
+        {
+            "check": "Metadata feature count matches list",
+            "status": "PASS",
+            "details": "Metadata count: 33; actual list length: 33"
+        },
+        {
+            "check": "All model features exist in dataset",
+            "status": "PASS",
+            "details": "Missing features: None"
+        },
+        {
+            "check": "Pre-toss feature list excludes toss/result fields",
+            "status": "PASS",
+            "details": "Suspicious feature names: None"
+        },
+        {
+            "check": "Target columns excluded from model inputs",
+            "status": "PASS",
+            "details": "Target columns found in dataset: ['team1_won', 'winner']; target columns used as features: []"
+        },
+        {
+            "check": "Historical features use date-batched updates",
+            "status": "PASS",
+            "details": "Date grouping found: True; daily update queue found: True; update loop follows queue creation: True. This is a source-structure check, not a complete runtime proof."
+        },
+        {
+            "check": "Elo uses date-batched rating updates",
+            "status": "PASS",
+            "details": "Date grouping found: True; daily delta queue found: True; rating update follows delta creation: True. This is a source-structure check, not a complete runtime proof."
+        },
+        {
+            "check": "Elo difference values are consistent",
+            "status": "PASS",
+            "details": "Maximum Elo difference error: 4.547473508864641e-13"
+        },
+        {
+            "check": "Model feature columns have no missing values",
+            "status": "PASS",
+            "details": "Missing values across model features: 0"
+        },
+        {
+            "check": "Pre-toss feature count is 33",
+            "status": "PASS",
+            "details": "Feature count found: 33"
+        }
+    ],
+    "limitation": "Static source checks and consistency checks are not a mathematical proof of absence of all leakage."
+}

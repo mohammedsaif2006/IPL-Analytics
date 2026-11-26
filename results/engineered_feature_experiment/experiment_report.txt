@@ -1,0 +1,21 @@
+IPL ENGINEERED FEATURE MODEL COMPARISON
+======================================================================
+
+Training: 728 matches
+Validation: 160 matches
+Test: 202 matches
+
+Feature selection used training data only.
+Hyperparameters selected using validation accuracy.
+Validation balanced accuracy used as tie-breaker.
+Test data was not used for model or feature selection.
+
+FINAL TEST RESULTS
+----------------------------------------------------------------------
+       feature_set         model  numeric_feature_count  validation_accuracy  validation_balanced_accuracy  accuracy  precision  recall  specificity  balanced_accuracy     f1  roc_auc  tn  fp  fn  tp
+      all_features decision_tree                     33               0.6312                        0.5743    0.5297     0.5682  0.4673       0.6000             0.5336 0.5128   0.5523  57  38  57  50
+      all_features           knn                     33               0.5438                        0.5387    0.4901     0.5294  0.3364       0.6632             0.4998 0.4114   0.5129  63  32  71  36
+    top_7_features decision_tree                      7               0.6062                        0.5445    0.4802     0.5312  0.1589       0.8421             0.5005 0.2446   0.5012  80  15  90  17
+top_6_nonredundant decision_tree                      6               0.6062                        0.5445    0.4802     0.5312  0.1589       0.8421             0.5005 0.2446   0.5012  80  15  90  17
+    top_7_features           knn                      7               0.5562                        0.5286    0.4752     0.5065  0.3645       0.6000             0.4822 0.4239   0.4832  57  38  68  39
+top_6_nonredundant           knn                      6               0.5438                        0.5408    0.4406     0.4595  0.3178       0.5789             0.4484 0.3757   0.4392  55  40  73  34

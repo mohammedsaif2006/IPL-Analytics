@@ -1,0 +1,30 @@
+IPL ANALYTICS - PHASE 12 PCA REPORT
+=======================================================
+Players analyzed: 732
+Original numerical features: 16
+Components required for 80% variance: 3
+Variance explained by selected components: 85.50%
+
+EXPLAINED VARIANCE
+-------------------------------------------------------
+principal_component  explained_variance_ratio  explained_variance_percent  cumulative_variance_percent
+                PC1              4.470851e-01                4.470851e+01                    44.708514
+                PC2              2.793528e-01                2.793528e+01                    72.643791
+                PC3              1.285627e-01                1.285627e+01                    85.500060
+                PC4              7.240937e-02                7.240937e+00                    92.740997
+                PC5              3.859007e-02                3.859007e+00                    96.600004
+                PC6              1.778696e-02                1.778696e+00                    98.378700
+                PC7              8.433943e-03                8.433943e-01                    99.222094
+                PC8              2.974493e-03                2.974493e-01                    99.519543
+                PC9              1.608510e-03                1.608510e-01                    99.680394
+               PC10              1.170706e-03                1.170706e-01                    99.797465
+               PC11              1.030513e-03                1.030513e-01                    99.900516
+               PC12              6.262866e-04                6.262866e-02                    99.963145
+               PC13              3.249920e-04                3.249920e-02                    99.995644
+               PC14              4.353750e-05                4.353750e-03                    99.999998
+               PC15              2.255730e-08                2.255730e-06                   100.000000
+               PC16              1.576307e-16                1.576307e-14                   100.000000
+
+PCA uses standardized player statistics.
+PCA is exploratory and does not establish player quality.
+Zero bowling statistics are retained as recorded.
